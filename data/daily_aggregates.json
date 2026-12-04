@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:58:58.753437+00:00",
+  "generated_at": "2026-12-04T22:16:38.625509+00:00",
   "years": {
     "2021": {
       "Hike": {
@@ -10937,6 +10937,15 @@
           "distance": 7668.3,
           "elevation_gain": 39.0,
           "moving_time": 2337.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21220322790"
+          ],
+          "count": 1,
+          "distance": 8468.7,
+          "elevation_gain": 102.0,
+          "moving_time": 2487.0
         }
       },
       "Snowboard": {
