@@ -15262,5 +15262,17 @@
     "start_date_local": "2026-12-09T15:51:49Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 12889.8,
+    "elevation_gain": 171.0,
+    "id": "21303472372",
+    "moving_time": 4371.0,
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-10T15:24:31Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
