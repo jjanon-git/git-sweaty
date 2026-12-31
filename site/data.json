@@ -8959,6 +8959,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 7,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20006,6 +20013,15 @@
           "distance": 10476.2,
           "elevation_gain": 12.0,
           "moving_time": 3579.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21529367765"
+          ],
+          "count": 1,
+          "distance": 10927.2,
+          "elevation_gain": 12.0,
+          "moving_time": 3966.0
         }
       },
       "Snowboard": {
@@ -20271,7 +20287,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T23:33:43.350945+00:00",
+  "generated_at": "2026-12-31T21:09:23.993309+00:00",
   "other_bucket": "OtherSports",
   "source": "strava",
   "type_meta": {
